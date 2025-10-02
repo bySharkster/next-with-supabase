@@ -1,0 +1,26 @@
+[
+  {
+    "idx": 0,
+    "id": "97fedd42-fd1d-4f78-a679-1f8faba0e278",
+    "title": "Learn Supabase",
+    "description": "Learn how to setup and connect supabase",
+    "status": "pending",
+    "created_at": "2025-10-02 21:48:02+00"
+  },
+  {
+    "idx": 1,
+    "id": "a3c484a7-bd95-4a4d-a204-1492efbdc86f",
+    "title": "Learn ShadCN UI",
+    "description": "learn how to cleanly create components based on ShadCN",
+    "status": "pending",
+    "created_at": "2025-10-02 21:49:12.670168+00"
+  },
+  {
+    "idx": 2,
+    "id": "a50f405c-5cba-4d4b-ba7a-82b10c2c6d64",
+    "title": "Learn Next.js",
+    "description": "Learn how next.js behave in server enviroment",
+    "status": "pending",
+    "created_at": "2025-10-02 21:48:42.41308+00"
+  }
+]
